@@ -64,5 +64,133 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-World Class Health is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+World Class Health is a global concierge health services company operating a Center of Excellence (COE) benefit for self-insured employers, consultants and health plans. It routes employees needing high-cost specialty care (orthopedics, spine, cardiac, bariatric and general surgery, imaging, infusions) to vetted U.S. and international providers, discloses provider pricing against benchmarks, assigns registered-nurse care managers from referral through recovery, and uses an AI-native member platform to identify members before they choose a provider. No public developer API is published on its website.
+
+**Areas:** Company · Healthcare · Employee Benefits · Centers of Excellence · Care Navigation · Surgery · Medical Travel
+
+## World Class Health on APIs.io
+
+Everything profiled for World Class Health is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/world-class-health/](https://apis.io/providers/world-class-health/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [World Class Health API](https://apis.io/apis/world-class-health/world-class-health-api/) — World Class Health API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-25); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1DocumentsResponse](https://apis.io/schemas/world-class-health/world-class-health-get-v1-documents-response/)
+- [GetV1IntegrationsGcpResourceKindsGcpcomputeinstanceResources](https://apis.io/schemas/world-class-health/world-class-health-get-v1-integrations-gcp-resource-kinds-gcpcomputeinstance-resources/)
+- [GetV1IntegrationsResponse](https://apis.io/schemas/world-class-health/world-class-health-get-v1-integrations-response/)
+- [GetV1IntegrationsSnowflakeResourceKindsSnowflakedatabaseReso](https://apis.io/schemas/world-class-health/world-class-health-get-v1-integrations-snowflake-resource-kinds-snowflakedatabase-reso/)
+- [PatchV1IntegrationsIntegrationidResourceKindsResourcekindRes](https://apis.io/schemas/world-class-health/world-class-health-patch-v1-integrations-integrationid-resource-kinds-resourcekind-res/)
+- [PutV1ResourcesUserAccountRequest](https://apis.io/schemas/world-class-health/world-class-health-put-v1-resources-user-account-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [World Class Health Context](https://apis.io/jsonld/world-class-health/world-class-health-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [World Class Health API Rules](https://apis.io/rules/world-class-health/world-class-health-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [World Class Health Authentication](https://apis.io/security/world-class-health/world-class-health-authentication/)
+- [World Class Health Domain Security](https://apis.io/security/world-class-health/world-class-health-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [World Class Health Plans Pricing](https://apis.io/plans/world-class-health/world-class-health-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [World Class Health Rate Limits](https://apis.io/rate-limits/world-class-health/world-class-health-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.worldclasshealth.com/)
+- [Documentation](https://developer.vanta.com/)
+- [Getting started](https://developer.vanta.com/docs/quickstart/manage-vanta)
+- [Sign up](https://experience.worldclasshealth.com/register)
+- [Support](https://www.worldclasshealth.com/faqs)
+- [Blog](https://www.worldclasshealth.com/blog)
+- [Trust centre](https://app.vanta.com/worldclasshealth/trust/38sxeyacn72xa0xbgp4k0)
+- [Privacy policy](https://www.worldclasshealth.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 40.3** — developing · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 25.5 |
+
+**Agent readiness 23.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.9** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/world-class-health/](https://apis.io/providers/world-class-health/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for World Class Health: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/world-class-health/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
